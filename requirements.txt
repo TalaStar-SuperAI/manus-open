@@ -53,7 +53,7 @@ jsonpatch==1.33
 jsonpointer==3.0.0
 justext==3.0.2
 langchain==0.3.14
-langchain_anthropic==0.3.3
+langchain_anthropic==1.4.6
 langchain_aws==0.2.15
 langchain_core==0.3.41
 langchain_fireworks==0.2.7

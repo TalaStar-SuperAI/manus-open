@@ -61,7 +61,7 @@ langchain_google_genai==2.0.8
 langchain_ollama==0.2.2
 langchain_openai==0.3.1
 langchain_text_splitters==0.3.6
-langsmith==0.2.11
+langsmith==0.8.18
 lmnr==0.4.62
 lxml==5.3.1
 MainContentExtractor==0.0.4
